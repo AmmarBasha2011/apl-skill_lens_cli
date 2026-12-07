@@ -1,0 +1,20 @@
+{
+  "name": "skill_lens_cli",
+  "package": "skill-lens-cli",
+  "version": "1.0.0",
+  "title": "مكتبة skill_lens_cli — مكتبة skill_lens للغة APL للغة APL",
+  "description": "مكتبة skill_lens للغة APL. كلمات عربية للغة APL تلف حزمة skill_lens.",
+  "entry": "skill_lens_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "skill-lens-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "skill_lens_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-skill_lens_cli"
+}

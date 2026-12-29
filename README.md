@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة skill_lens_cli للغة APL
 
 مكتبة skill_lens للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skill_lens`.
